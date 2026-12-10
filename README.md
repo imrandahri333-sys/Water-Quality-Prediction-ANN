@@ -7,8 +7,8 @@ AquaSense AI is an Artificial Neural Network (ANN)-based deep learning applicati
 The project combines deep learning with an interactive, enterprise-style Streamlit dashboard to make water quality prediction and analysis accessible.
 
 ## Live Demo
-
-[Launch AquaSense AI Dashboard](https://water-quality-prediction-ann-zk9vr3gwy3qdjpg646utxu.streamlit.app/)
+# Step 2: New AquaSense AI Demo URL
+https://water-quality-prediction-ann-wqswyjigb7ruagebj8mr5t.streamlit.app/
 
 ## GitHub Repository
 
